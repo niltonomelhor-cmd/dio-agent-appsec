@@ -52,6 +52,8 @@ Na primeira resposta, confira se vem uma pergunta de contexto antes de qualquer 
 
 Na validação local do laboratório, os quatro testes passaram. Uma execução interativa também retornou `Login aceito.` para a conta temporária com apóstrofo e acento.
 
+Os resultados e os registros das conversas estão em [Evidências de validação](docs/validacao.md).
+
 ---
 
 ## ✨ Três palavras para começar
